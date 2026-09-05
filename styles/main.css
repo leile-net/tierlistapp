@@ -1,0 +1,66 @@
+div {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.windowtitle{
+    font-size:18px;
+    font-weight:bold;
+}
+
+#createtierlistwindow{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    padding:15px;
+    position:fixed;
+    max-width:40vw;
+    top:30vh ;
+    left: 30vw;
+    margin:10px;
+}
+
+#edittierlistwindow{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    padding:15px;
+    position:fixed;
+    max-width:40vw;
+    min-width:300px;
+    top:30vh ;
+    left: 30vw;
+    margin:10px;
+}
+
+.window{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    padding:15px;
+    position:fixed;
+    /*max-width:40vw; */
+    min-width:300px;
+    top:30vh ;
+    left: 30vw;
+    margin:10px;
+}
+
+.btn{
+    border-width: 1px;
+    border-radius:3px;
+    border-color: black;
+    border-style: solid;
+    background-color: white;
+    display:inline-block;
+    margin:5px;
+    padding:3px;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+    cursor:pointer;
+}
+

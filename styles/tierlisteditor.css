@@ -1,0 +1,84 @@
+
+.tierscontainer {
+  display: grid;
+  /* grid-template-columns: max-content max-content max-content max-content; */
+  grid-template-columns: 25% 75%;
+  border-style: solid;
+  padding: 0px;
+}
+
+.itemscontainer {
+  display: grid;
+  /* grid-template-columns: max-content max-content max-content max-content; */
+  grid-template-columns: max-content max-content max-content max-content;
+  /* border-style: solid; */
+  padding: 20px;
+}
+.tiertitlediv{
+    display:inline-block;
+    text-align: center;
+}
+
+.tiercontentdiv{
+    display:inline-block;
+    text-align: left;
+}
+
+#createtierwindow{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    width: 350px;
+    height: 250px;
+    position:fixed;
+    top:25% ;
+    left: 35%;
+    margin:10px;
+    padding:15px;
+
+}
+
+#edititemwindow{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    width: 300px;
+    /*height: 250px; */
+    position:fixed;
+    top:25% ;
+    left: 35%;
+    margin:10px;
+    padding:15px;
+
+}
+
+
+#edittierwindow{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    width: 40vw;
+    position:fixed;
+    top:30vh ;
+    left: 30vw;
+    margin:10px;
+    padding:15px;
+
+}
+
+#commentswindow{
+    border-width: 4px;
+    border-color: black;
+    border-style: double;
+    background-color: lightyellow;
+    position:fixed;
+    max-width:40vw;
+    top:30vh ;
+    left: 30vw;
+    margin:10px;
+    padding:15px;
+
+}
